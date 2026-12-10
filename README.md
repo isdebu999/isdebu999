@@ -3,33 +3,8 @@
         <img src="https://count.getloli.com/@isdebu999?name=isdebu999&theme=random&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="isdebu999">
     </p>
 </div>
-
-<img src="assets/Goku_Img.gif" width="220px" align="left" style="margin-right: 20px; border-radius: 10px;" />
-
-
-```csharp
-------------------------------------------------------------
-
-username: debu_21
-whoami: cs @ bit
-pronouns: he/him/debu
-os: mac linux
-languages: java, javascript, sql
-learning: spring boot, react, python
-reading: 
-locations: wb, india
-hobbies: programming, gaming, anime/manga, music
-song: Kendrick Lamar - HUMBLE
-favorite.game: cricket
-favorite.anime: attack on titan
-anime.character: Levi Ackerman
-fun.fact: I debug better at night
-quote: "Give up on your dreams and die." – Levi Ackerman
-
-------------------------------------------------------------
-```
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/isdebu999/isdebu999/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+<div data-importer="stats" align="left">
+<img data-importer="image" align="right" height="150" src="https://i.pinimg.com/originals/ae/90/bc/ae90bc12b2df2f9d0f32679fb2d09010.gif"  />
   <img src="https://raw.githubusercontent.com/isdebu999/isdebu999/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
@@ -91,7 +66,7 @@ quote: "Give up on your dreams and die." – Levi Ackerman
 
 ###
 
-<img data-importer="image" align="right" height="150" src="https://i.pinimg.com/originals/ae/90/bc/ae90bc12b2df2f9d0f32679fb2d09010.gif"  />
+
 
 ###
 
