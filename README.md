@@ -5,8 +5,7 @@
 </div>
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/isdebu999/isdebu999/stats-output/stats.svg?hi
-  de_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/isdebu999/isdebu999/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
   <img src="https://raw.githubusercontent.com/isdebu999/isdebu999/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
@@ -77,10 +76,10 @@
         <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/bomberman-contribution-graph.svg?game=bomberman" width="600" />
       </picture>
       <picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman">
+        <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman" width="600" />
+      </picture>
     </td>
     <td align="center">
       <img data-importer="image" width="230" src="https://i.pinimg.com/originals/ae/90/bc/ae90bc12b2df2f9d0f32679fb2d09010.gif" alt="anime gif" />
