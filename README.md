@@ -76,6 +76,11 @@
         <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
         <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/bomberman-contribution-graph.svg?game=bomberman" width="600" />
       </picture>
+      <picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isdebu999/isdebu999/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
     </td>
     <td align="center">
       <img data-importer="image" width="230" src="https://i.pinimg.com/originals/ae/90/bc/ae90bc12b2df2f9d0f32679fb2d09010.gif" alt="anime gif" />
