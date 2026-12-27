@@ -83,7 +83,7 @@
       </picture>
     </td>
     <td align="center">
-      <img data-importer="image" width="210" src="https://media.tenor.com/R27K0kS1sC8AAAAM/nami-one-piece.gif" alt="anime gif" />
+      <img data-importer="image" width="300" height="220" src="https://gifdb.com/images/thumbnail/girl-face-close-up-with-building-saying-ll-w6wj4cym6mfvghsh.gif" alt="nami_picture" />
     </td>
   </tr>
 </table>
